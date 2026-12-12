@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-11T10:12:20.215980",
+  "scanned_at": "2026-12-12T10:36:00.400808",
   "profile": "desa",
   "summary": {
     "total": 213,
@@ -9,6 +9,37 @@
     "critical": 0
   },
   "results": [
+    {
+      "name": "Gendingan",
+      "category": "DESA",
+      "kecamatan": "Widodaren",
+      "url": "https://gendingan.kabngawi.id",
+      "url_lama": "https://gendingan.desa.id",
+      "domain": "kabngawi.id",
+      "domain_migrated": true,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "OpenSID",
+      "opensid_version": "2607.0.1",
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "opensid",
+        "akismet": false,
+        "comment_admin_url": "https://gendingan.kabngawi.id/index.php/comment"
+      },
+      "title": "Website Resmi Desa Gendingan Kecamatan Widodaren Kabupaten Ngawi",
+      "last_post": {
+        "title": "Pemdes Gendingan Siap Salurkan 35 Ton Bantuan Pangan Beras pada Senin, 14 Desember 2026",
+        "href": "https://gendingan.kabngawi.id/artikel/2026/12/12/pemdes-gendingan-siap-salurkan-35-ton-bantuan-pangan-beras-pada-senin-14-desember-2026",
+        "date": "2026-12-12 09:37:40"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
     {
       "name": "Kiyonten",
       "category": "DESA",
@@ -902,37 +933,6 @@
         "title": "Perangkat Desa Kartoharjo Gotong Royong Membersihkan Lingkungan Kantor Desa",
         "href": "https://kartoharjo.kabngawi.id/artikel/2026/11/23/perangkat-desa-kartoharjo-gotong-royong-membersihkan-lingkungan-kantor-desa",
         "date": "2026-11-23 14:52:28"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "Gendingan",
-      "category": "DESA",
-      "kecamatan": "Widodaren",
-      "url": "https://gendingan.kabngawi.id",
-      "url_lama": "https://gendingan.desa.id",
-      "domain": "kabngawi.id",
-      "domain_migrated": true,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "OpenSID",
-      "opensid_version": "2607.0.1",
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
-        "akismet": false,
-        "comment_admin_url": "https://gendingan.kabngawi.id/index.php/comment"
-      },
-      "title": "Website Resmi Desa Gendingan Kecamatan Widodaren Kabupaten Ngawi",
-      "last_post": {
-        "title": "Pemdes Gendingan Buka Layanan Jemput Bola Pendaftaran Perlinsos di Dusun Gendingan Kidul",
-        "href": "https://gendingan.kabngawi.id/artikel/2026/11/20/pemdes-gendingan-buka-layanan-jemput-bola-pendaftaran-perlinsos-di-dusun-gendingan-kidul",
-        "date": "2026-11-20 10:26:29"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -2876,16 +2876,16 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://sambiroto.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Sambiroto Kecamatan Padas Kabupaten Ngawi",
       "last_post": {
         "title": "Pemdes Sambiroto Fasilitasi Penyaluran Bantuan Pangan kepada 415 Penerima Manfaat",
         "href": "https://sambiroto.kabngawi.id/artikel/2025/12/28/pemdes-sambiroto-fasilitasi-penyaluran-bantuan-pangan-kepada-415-penerima-manfaat",
-        "date": "2025-12-28 00:00:00"
+        "date": "2025-12-28 08:18:50"
       },
       "repeated_posts": [],
       "keywords": [],
