@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-17T01:30:55.045982",
+  "scanned_at": "2026-12-17T23:37:24.535857",
   "profile": "desa",
   "summary": {
     "total": 213,
@@ -34,6 +34,37 @@
         "title": "Sejumlah 1.412 KPM Desa Wonokerto Terima Bantuan Pangan Beras Hari Ini",
         "href": "https://wonokerto-ngawi.desa.id/artikel/2026/12/16/sejumlah-1412-kpm-desa-wonokerto-terima-bantuan-pangan-beras-hari-ini",
         "date": "2026-12-16 13:27:43"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "Patalan",
+      "category": "DESA",
+      "kecamatan": "Kendal",
+      "url": "https://patalan.kabngawi.id",
+      "url_lama": "https://patalan.desa.id",
+      "domain": "kabngawi.id",
+      "domain_migrated": true,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "OpenSID",
+      "opensid_version": "2607.0.1",
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "opensid",
+        "akismet": false,
+        "comment_admin_url": "https://patalan.kabngawi.id/index.php/comment"
+      },
+      "title": "Website Resmi Desa Patalan",
+      "last_post": {
+        "title": "SUKSESNYA PROGRAM PTSL TAHUN 2026 DI DESA PATALAN",
+        "href": "https://patalan.kabngawi.id/artikel/2026/12/16/suksesnya-program-ptsl-tahun-2026-di-desa-patalan",
+        "date": "2026-12-16 10:06:51"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -520,10 +551,10 @@
       "opensid_version": null,
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://sukowiyono.desa.id/index.php/comment"
       },
       "title": "Website Resmi Desa Sukowiyono",
       "last_post": {
@@ -2583,37 +2614,6 @@
       "foreign_scripts": []
     },
     {
-      "name": "Patalan",
-      "category": "DESA",
-      "kecamatan": "Kendal",
-      "url": "https://patalan.kabngawi.id",
-      "url_lama": "https://patalan.desa.id",
-      "domain": "kabngawi.id",
-      "domain_migrated": true,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "OpenSID",
-      "opensid_version": "2607.0.1",
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
-        "akismet": false,
-        "comment_admin_url": "https://patalan.kabngawi.id/index.php/comment"
-      },
-      "title": "Website Resmi Desa Patalan",
-      "last_post": {
-        "title": "PELANTIKAN DAN PENGAMBILAN SUMPAH JABATAN KEPALA URUSAN PERENCANAAN DESA PATALAN KECAMATAN KENDAL KABUPATEN NGAWI",
-        "href": "https://patalan.kabngawi.id/artikel/2026/05/21/pelantikan-dan-pengambilan-sumpah-jabatan-kepala-urusan-perencanaan-desa-patalan-kecamatan-kendal-kabupaten-ngawi",
-        "date": "2026-05-21 16:16:50"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
       "name": "Papungan",
       "category": "DESA",
       "kecamatan": "Pitu",
@@ -3186,10 +3186,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://plosolor.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Ploso Lor Kecamatan Karangjati Kabupaten Ngawi",
       "last_post": {
@@ -3217,10 +3217,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://sine.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Sine Kecamatan Sine Kabupaten Ngawi",
       "last_post": {
