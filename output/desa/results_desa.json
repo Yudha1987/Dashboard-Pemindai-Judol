@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T23:02:18.801031",
+  "scanned_at": "2026-12-20T23:25:02.890653",
   "profile": "desa",
   "summary": {
     "total": 213,
@@ -9,6 +9,37 @@
     "critical": 0
   },
   "results": [
+    {
+      "name": "Watualang",
+      "category": "DESA",
+      "kecamatan": "Ngawi",
+      "url": "https://watualang.kabngawi.id",
+      "url_lama": "https://watualang.desa.id",
+      "domain": "kabngawi.id",
+      "domain_migrated": true,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "OpenSID",
+      "opensid_version": "2607.0.1",
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "opensid",
+        "akismet": false,
+        "comment_admin_url": "https://watualang.kabngawi.id/index.php/comment"
+      },
+      "title": "Website Resmi Desa Watualang Kecamatan Ngawi Kabupaten Ngawi",
+      "last_post": {
+        "title": "Warga Gang Gantolan Gotong Royong Bersihkan Lingkungan dan Rawat Infrastruktur Desa",
+        "href": "https://watualang.kabngawi.id/artikel/2026/12/20/warga-gang-gantolan-gotong-royong-bersihkan-lingkungan-dan-rawat-infrastruktur-desa",
+        "date": "2026-12-20 09:12:58"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
     {
       "name": "Jatirejo Ngawi",
       "category": "DESA",
@@ -568,37 +599,6 @@
       "foreign_scripts": []
     },
     {
-      "name": "Watualang",
-      "category": "DESA",
-      "kecamatan": "Ngawi",
-      "url": "https://watualang.kabngawi.id",
-      "url_lama": "https://watualang.desa.id",
-      "domain": "kabngawi.id",
-      "domain_migrated": true,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "OpenSID",
-      "opensid_version": "2607.0.1",
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
-        "akismet": false,
-        "comment_admin_url": "https://watualang.kabngawi.id/index.php/comment"
-      },
-      "title": "Website Resmi Desa Watualang Kecamatan Ngawi Kabupaten Ngawi",
-      "last_post": {
-        "title": "Pemerintah Desa Watualang Bangun TPT Jalan Lingkungan Dusun Krajan Selatan, Dukung Akses Menuju Makam Gupitosari",
-        "href": "https://watualang.kabngawi.id/artikel/2026/12/09/pemerintah-desa-watualang-bangun-tpt-jalan-lingkungan-dusun-krajan-selatan-dukung-akses-menuju-makam-gupitosari",
-        "date": "2026-12-09 13:50:45"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
       "name": "Sukowiyono",
       "category": "DESA",
       "kecamatan": "Padas",
@@ -644,10 +644,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://gunungsari.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Gunungsari Desa GUNUNGSARI Kecamatan KASREMAN Kabupaten NGAWI",
       "last_post": {
@@ -2504,10 +2504,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://ngrayudan.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Ngrayudan Kecamatan Jogorogo Kabupaten Ngawi",
       "last_post": {
@@ -2845,10 +2845,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://mantingan.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Mantingan Kecamatan Mantingan Kabupaten Ngawi",
       "last_post": {
@@ -2907,10 +2907,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://babadan-paron.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Babadan Kecamatan Paron Kabupaten Ngawi",
       "last_post": {
@@ -2938,10 +2938,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://sidomakmur.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Sidomakmur Kecamatan Widodaren Kabupaten Ngawi",
       "last_post": {
@@ -3403,10 +3403,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://dadapan.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Dadapan Kecamatan Kendal Kabupaten Ngawi",
       "last_post": {
@@ -3651,10 +3651,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://giriharjo.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Giriharjo Kecamatan Ngrambe Kabupaten Ngawi",
       "last_post": {
