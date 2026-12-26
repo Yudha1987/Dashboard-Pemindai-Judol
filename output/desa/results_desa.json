@@ -1,11 +1,11 @@
 {
-  "scanned_at": "2026-12-25T23:58:09.794226",
+  "scanned_at": "2026-12-26T23:37:26.124047",
   "profile": "desa",
   "summary": {
     "total": 213,
     "detected": 0,
-    "safe": 149,
-    "offline": 64,
+    "safe": 148,
+    "offline": 65,
     "critical": 0
   },
   "results": [
@@ -1667,10 +1667,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://ringinanom.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Ringinanom Kecamatan Karangjati Kabupaten Ngawi",
       "last_post": {
@@ -2008,10 +2008,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://dumplengan.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Dumplengan Kecamatan Pitu Kabupaten Ngawi",
       "last_post": {
@@ -2039,10 +2039,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://cantel.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Cantel Kecamatan Pitu Kabupaten Ngawi",
       "last_post": {
@@ -2535,10 +2535,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://widodaren-gerih.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Widodaren Kecamatan Gerih Kabupaten Ngawi",
       "last_post": {
@@ -2690,10 +2690,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://sambiroto.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Sambiroto Kecamatan Padas Kabupaten Ngawi",
       "last_post": {
@@ -4257,37 +4257,6 @@
       "foreign_scripts": []
     },
     {
-      "name": "Gendol",
-      "category": "DESA",
-      "kecamatan": "Sine",
-      "url": "https://gendol.kabngawi.id",
-      "url_lama": "https://gendol.desa.id",
-      "domain": "kabngawi.id",
-      "domain_migrated": true,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "OpenSID",
-      "opensid_version": "2607.0.1",
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": null,
-        "akismet": false,
-        "comment_admin_url": ""
-      },
-      "title": "Website Resmi Desa Gendol Kecamatan Sine Kabupaten Ngawi",
-      "last_post": {
-        "title": "Pelatihan Srigati",
-        "href": "https://gendol.kabngawi.id/artikel/2022/11/21/pelatihan-srigati",
-        "date": "2022-11-21 00:00:00"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
       "name": "Kebon",
       "category": "DESA",
       "kecamatan": "Paron",
@@ -5729,6 +5698,28 @@
       "status": "OFFLINE",
       "http_status": null,
       "error": "Offline / DNS tidak ditemukan",
+      "platform": null,
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": null,
+      "title": "",
+      "last_post": null,
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "Gendol",
+      "category": "DESA",
+      "kecamatan": "Sine",
+      "url": "https://gendol.kabngawi.id",
+      "url_lama": "https://gendol.desa.id",
+      "domain": "kabngawi.id",
+      "domain_migrated": true,
+      "status": "OFFLINE",
+      "http_status": 403,
+      "error": "Offline / Connection Timeout (HTTP 403)",
       "platform": null,
       "opensid_version": null,
       "spam_comments": [],
