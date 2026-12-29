@@ -1,14 +1,200 @@
 {
-  "scanned_at": "2026-12-28T00:13:30.121995",
+  "scanned_at": "2026-12-29T03:09:13.431413",
   "profile": "opd",
   "summary": {
     "total": 76,
-    "detected": 1,
-    "safe": 67,
-    "offline": 8,
-    "critical": 1
+    "detected": 0,
+    "safe": 76,
+    "offline": 0,
+    "critical": 0
   },
   "results": [
+    {
+      "name": "KASREMAN",
+      "category": "KECAMATAN",
+      "kecamatan": "",
+      "url": "https://kasreman.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": false,
+        "system": "wordpress",
+        "akismet": false,
+        "comment_admin_url": "https://kasreman.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Kecamatan Kasreman | Kab. Ngawi – Website Resmi Kecamatan Kasreman Kabupaten Ngawi",
+      "last_post": {
+        "title": "Camat Kasreman Hadiri Pelatihan Pembuatan Asam Amino dan Benih Padi Media Kering di Desa Cangakan",
+        "href": "https://kasreman.ngawikab.go.id/camat-kasreman-hadiri-pelatihan-pembuatan-asam-amino-dan-benih-padi-media-kering-di-desa-cangakan/",
+        "date": "2026-12-29 02:34:30"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "BRINGIN",
+      "category": "KECAMATAN",
+      "kecamatan": "",
+      "url": "https://bringin.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": false,
+        "comment_admin_url": "https://bringin.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Kecamatan Bringin | Kab. Ngawi - Website Resmi Kecamatan Bringin Kabupaten Ngawi",
+      "last_post": {
+        "title": "RAKOR KEMENDAGRI: TIM PENATAR PEMERINTAH AKAN MENJANGKAU MASYARAKAT DI KECAMATAN",
+        "href": "https://bringin.ngawikab.go.id/2026/12/rakor-kemendagri-tim-penatar-pemerintah-akan-menjangkau-masyarakat-di-kecamatan/",
+        "date": "2026-12-28 12:23:33"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "GERIH",
+      "category": "KECAMATAN",
+      "kecamatan": "",
+      "url": "https://gerih.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": false,
+        "system": "wordpress",
+        "akismet": false,
+        "comment_admin_url": "https://gerih.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Kecamatan Gerih | Kab. Ngawi – Website Resmi Kecamatan Gerih Kabupaten Ngawi",
+      "last_post": {
+        "title": "KKN Tematik STIT KP Paron Di Kecamatan Gerih",
+        "href": "https://gerih.ngawikab.go.id/2026/12/2205/",
+        "date": "2026-12-28 07:51:49"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "BAPPERIDA",
+      "category": "OPD",
+      "kecamatan": "",
+      "url": "https://bapperida.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": false,
+        "system": "wordpress",
+        "akismet": false,
+        "comment_admin_url": "https://bapperida.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "menu 4 - Badan Perencanaan Pembangunan, Riset dan Inovasi Daerah",
+      "last_post": {
+        "title": "ALUR SEGO CENTINI (Arisan Telur Semangat Gotong Royong Cegah Stunting Sejak Dini)",
+        "href": "https://bapperida.ngawikab.go.id/2026/12/28/alur-sego-centini-arisan-telur-semangat-gotong-royong-cegah-stunting-sejak-dini/",
+        "date": "2026-12-28 03:36:48"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "BKPSDM",
+      "category": "OPD",
+      "kecamatan": "",
+      "url": "https://bkpsdm.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": false,
+        "system": "wordpress",
+        "akismet": false,
+        "comment_admin_url": "https://bkpsdm.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "BKPSDM Kabupaten Ngawi – BKPSDM Kabupaten Ngawi Online, berita seputar kepegawaian",
+      "last_post": {
+        "title": "BKPSDM Kota Blitar Kunjungi Ngawi, Pelajari Manajemen Talenta ASN dan Kerja Sama Inovasi Daerah",
+        "href": "https://bkpsdm.ngawikab.go.id/bkpsdm-kota-blitar-kunjungi-ngawi-pelajari-manajemen-talenta-asn-dan-kerja-sama-inovasi-daerah/",
+        "date": "2026-12-28 01:54:04"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS KARANGJATI",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmkarangjati.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmkarangjati.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Karangjati | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Karangjati",
+      "last_post": {
+        "title": "PUSKESMAS KARANGJATI IKUTI PELATIHAN DETEKSI DINI GANGGUAN PENGLIHATAN PADA SISWA PENYANDANG DISABILITAS MELALUI PROGRAM I-SEE",
+        "href": "https://pkmkarangjati.ngawikab.go.id/puskesmas-karangjati-ikuti-pelatihan-deteksi-dini-gangguan-penglihatan-pada-siswa-penyandang-disabilitas-melalui-program-i-see/",
+        "date": "2026-12-28 01:45:58"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
     {
       "name": "NGRAMBE",
       "category": "KECAMATAN",
@@ -34,86 +220,6 @@
         "title": "Bantuan Sosial Ngrambe Diserahkan kepada Korban Bencana",
         "href": "https://ngrambe.ngawikab.go.id/2026/12/bantuan-sosial-ngrambe-korban-bencana-23-desember-2026/",
         "date": "2026-12-27 09:46:55"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "BAPPERIDA",
-      "category": "OPD",
-      "kecamatan": "",
-      "url": "https://bapperida.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "DETECTED",
-      "http_status": 200,
-      "error": null,
-      "platform": "Website Lain",
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": "wordpress",
-        "akismet": false,
-        "comment_admin_url": "https://bapperida.ngawikab.go.id/wp-admin/edit-comments.php"
-      },
-      "title": "menu 4 - Badan Perencanaan Pembangunan, Riset dan Inovasi Daerah",
-      "last_post": {
-        "title": "CETING RECAMILI MIDER (Cegah Stunting dari Remaja, Catin, Ibu Hamil, Balita dengan Pendampingan Kader)",
-        "href": "https://bapperida.ngawikab.go.id/2026/12/27/ceting-recamili-mider-cegah-stunting-dari-remaja-catin-ibu-hamil-balita-dengan-pendampingan-kader/",
-        "date": "2026-12-27 03:29:06"
-      },
-      "repeated_posts": [],
-      "keywords": [
-        {
-          "keyword": "CRITICAL: Terindikasi Spam Injection / Hack Bahasa Asing",
-          "category": "Spam Bahasa Asing",
-          "source": "Body",
-          "foreign": true,
-          "script": "cyrillic",
-          "page": "https://bapperida.ngawikab.go.id/category/uncategorized/"
-        }
-      ],
-      "critical": true,
-      "foreign_scripts": [
-        {
-          "script": "cyrillic",
-          "label": "Karakter Non-Latin (Cyrillic)",
-          "source": "Body",
-          "count": 327,
-          "sample": "n Teknologi Read More » Что выводит X42863 Uncate",
-          "page": "https://bapperida.ngawikab.go.id/category/uncategorized/"
-        }
-      ]
-    },
-    {
-      "name": "BRINGIN",
-      "category": "KECAMATAN",
-      "kecamatan": "",
-      "url": "https://bringin.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "Website Lain",
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": "wordpress",
-        "akismet": false,
-        "comment_admin_url": "https://bringin.ngawikab.go.id/wp-admin/edit-comments.php"
-      },
-      "title": "Kecamatan Bringin | Kab. Ngawi - Website Resmi Kecamatan Bringin Kabupaten Ngawi",
-      "last_post": {
-        "title": "HARI IBU",
-        "href": "https://bringin.ngawikab.go.id/2026/12/hari-ibu/",
-        "date": "2026-12-25 04:19:37"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -152,68 +258,6 @@
       "foreign_scripts": []
     },
     {
-      "name": "KASREMAN",
-      "category": "KECAMATAN",
-      "kecamatan": "",
-      "url": "https://kasreman.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "Website Lain",
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": "wordpress",
-        "akismet": false,
-        "comment_admin_url": "https://kasreman.ngawikab.go.id/wp-admin/edit-comments.php"
-      },
-      "title": "Kecamatan Kasreman | Kab. Ngawi – Website Resmi Kecamatan Kasreman Kabupaten Ngawi",
-      "last_post": {
-        "title": "Lanjutkan Musdesus di Lima Desa, Kecamatan Kasreman Kawal Pembahasan Penggunaan Dana Desa Tahun 2027",
-        "href": "https://kasreman.ngawikab.go.id/lanjutkan-musdesus-di-lima-desa-kecamatan-kasreman-kawal-pembahasan-penggunaan-dana-desa-tahun-2027/",
-        "date": "2026-12-23 07:13:36"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "GERIH",
-      "category": "KECAMATAN",
-      "kecamatan": "",
-      "url": "https://gerih.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "Website Lain",
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": "wordpress",
-        "akismet": false,
-        "comment_admin_url": "https://gerih.ngawikab.go.id/wp-admin/edit-comments.php"
-      },
-      "title": "Kecamatan Gerih | Kab. Ngawi – Website Resmi Kecamatan Gerih Kabupaten Ngawi",
-      "last_post": {
-        "title": "Pemdes Keraskulon Gelar Musyawarah Desa Bahas Prioritas Dana Desa dan Penyusunan APBDes 2027",
-        "href": "https://gerih.ngawikab.go.id/2026/12/pemdes-keraskulon-gelar-musyawarah-desa-bahas-prioritas-dana-desa-dan-penyusunan-apbdes-2027/",
-        "date": "2026-12-23 06:48:11"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
       "name": "SUARA NGAWI",
       "category": "LAINNYA",
       "kecamatan": "",
@@ -238,6 +282,37 @@
         "title": "Gerakan Indonesia ASRI Serentak, Pemkab Ngawi dan Masyarakat Satukan Langkah Jaga Bumi",
         "href": "https://suara.ngawikab.go.id/2026/12/23/gerakan-indonesia-asri-serentak-pemkab-ngawi-dan-masyarakat-satukan-langkah-jaga-bumi/",
         "date": "2026-12-23 03:37:57"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS TAMBAKBOYO",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmtambakboyo.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmtambakboyo.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Tambakboyo | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Tambakboyo",
+      "last_post": {
+        "title": "PENGUMUMAN PENGADAAN PEGAWAI BADAN LAYANAN UMUM DAERAH (BLUD) NON-ASN PADA PUSKESMAS TAMBAKBOYO TAHUN 2026",
+        "href": "https://pkmtambakboyo.ngawikab.go.id/pengumuman-pengadaan-pegawai-badan-layanan-umum-daerah-blud-non-asn-pada-puskesmas-tambakboyo-tahun-2026/",
+        "date": "2026-12-23 02:53:58"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -307,37 +382,6 @@
       "foreign_scripts": []
     },
     {
-      "name": "PUSKESMAS KARANGJATI",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmkarangjati.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "Website Lain",
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": "wordpress",
-        "akismet": false,
-        "comment_admin_url": "https://pkmkarangjati.ngawikab.go.id/wp-admin/edit-comments.php"
-      },
-      "title": "Puskesmas Karangjati | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Karangjati",
-      "last_post": {
-        "title": "PERKUAT KOLABORASI GURU DAN TENAGA KESEHATAN, EMPAT PUSKESMAS DI NGAWI GELAR PERTEMUAN GURU KESEHATAN MATA TAHAP 1 DAN 2 UNTUK WUJUDKAN GENERASI SEHAT MATA DAN BERPRESTASI",
-        "href": "https://pkmkarangjati.ngawikab.go.id/perkuat-kolaborasi-guru-dan-tenaga-kesehatan-empat-puskesmas-di-ngawi-gelar-pertemuan-guru-kesehatan-mata-tahap-1-dan-2-untuk-wujudkan-generasi-sehat-mata-dan-berprestasi/",
-        "date": "2026-12-22 02:11:19"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
       "name": "PADAS",
       "category": "KECAMATAN",
       "kecamatan": "",
@@ -393,37 +437,6 @@
         "title": "Kenali Potret Ngawi melalui Empat Indikator Strategis Pembangunan",
         "href": "https://kominfo.ngawikab.go.id/kenali-potret-ngawi-melalui-empat-indikator-strategis-pembangunan/",
         "date": "2026-12-18 09:40:02"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "BKPSDM",
-      "category": "OPD",
-      "kecamatan": "",
-      "url": "https://bkpsdm.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "Website Lain",
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": "wordpress",
-        "akismet": false,
-        "comment_admin_url": "https://bkpsdm.ngawikab.go.id/wp-admin/edit-comments.php"
-      },
-      "title": "BKPSDM Kabupaten Ngawi – BKPSDM Kabupaten Ngawi Online, berita seputar kepegawaian",
-      "last_post": {
-        "title": "Layanan Karpeg, Karis, dan Karsu Digital Kini Melalui Aplikasi MyASN BKN",
-        "href": "https://bkpsdm.ngawikab.go.id/layanan-karpeg-karis-dan-karsu-digital-kini-melalui-aplikasi-myasn-bkn/",
-        "date": "2026-12-18 03:30:21"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -1065,9 +1078,9 @@
       "opensid_version": null,
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
+        "has_comments": true,
         "system": "wordpress",
-        "akismet": false,
+        "akismet": true,
         "comment_admin_url": "https://pkmkasreman.ngawikab.go.id/wp-admin/edit-comments.php"
       },
       "title": "Puskesmas Kasreman | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Kasreman",
@@ -1075,6 +1088,37 @@
         "title": "Kunjungan Kesehatan Jiwa (Keswa) dalam Fasilitasi Pembuatan KTP bagi ODGJ di Desa Kiyonten, Kecamatan Kasreman, Kabupaten Ngawi",
         "href": "https://pkmkasreman.ngawikab.go.id/kunjungan-kesehatan-jiwa-keswa-dalam-fasilitasi-pembuatan-ktp-bagi-odgj-di-desa-kiyonten-kecamatan-kasreman-kabupaten-ngawi/",
         "date": "2026-10-27 05:42:00"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS KAUMAN",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmkauman.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmkauman.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Kauman Widodaren | Kabupaten Ngawi – Selamat Datang Di Website Resmi Puskesmas Kauman Widodaren",
+      "last_post": {
+        "title": "SELAMAT HARI JADI JAWA TIMUR KE-81 “Jatim Tangguh, Terus Bertumbuh”",
+        "href": "https://pkmkauman.ngawikab.go.id/?p=291",
+        "date": "2026-10-12 02:18:15"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -1175,6 +1219,37 @@
       "foreign_scripts": []
     },
     {
+      "name": "PUSKESMAS WALIKUKUN",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmwalikukun.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmwalikukun.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Walikukun | Kabupaten Ngawi – Selamat Datang Di Website Resmi Puskesmas Walikukun",
+      "last_post": {
+        "title": "PENGUMUMAN HASIL SELEKSI PENGADAAN TENAGA BADAN LAYANAN UMUM DAERAH ( BLUD)NON ASN PADA BADAN LAYANAN UMUM DAERAH PUSKESMAS WALIKUKUN TAHUN 2026",
+        "href": "https://pkmwalikukun.ngawikab.go.id/pengumuman-hasil-seleksi-pengadaan-tenaga-badan-layanan-umum-daerah-bludnon-asn-pada-badan-layanan-umum-daerah-puskesmas-walikukun-tahun-2026/",
+        "date": "2026-10-02 07:35:22"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
       "name": "PUSKESMAS GENENG",
       "category": "PUSKESMAS",
       "kecamatan": "",
@@ -1220,9 +1295,9 @@
       "opensid_version": null,
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
+        "has_comments": true,
         "system": "wordpress",
-        "akismet": false,
+        "akismet": true,
         "comment_admin_url": "https://pkmkedunggalar.ngawikab.go.id/wp-admin/edit-comments.php"
       },
       "title": "Puskesmas Kedunggalar | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Kedunggalar",
@@ -1251,9 +1326,9 @@
       "opensid_version": null,
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
+        "has_comments": true,
         "system": "wordpress",
-        "akismet": false,
+        "akismet": true,
         "comment_admin_url": "https://pkmngawipurba.ngawikab.go.id/wp-admin/edit-comments.php"
       },
       "title": "Puskesmas Ngawi Purba | Kabupaten Ngawi -",
@@ -1292,6 +1367,99 @@
         "title": "Pengumuman Hasil Akhir Seleksi BLUD Non ASN Puskesmas Pangkur",
         "href": "https://pkmpangkur.ngawikab.go.id/pengumuman-hasil-akhir-seleksi-blud-non-asn-puskesmas-pangkur/",
         "date": "2026-10-02 06:14:33"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS KARANGANYAR",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmkaranganyar.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "opensid",
+        "akismet": true,
+        "comment_admin_url": "https://pkmkaranganyar.ngawikab.go.id/index.php/comment"
+      },
+      "title": "Puskesmas Karanganyar | Kabupaten Ngawi – Selamat Datang Di Website Resmi Puskesmas Karanganyar",
+      "last_post": {
+        "title": "HASIL SELEKSI KOMPETENSI PENERIMAAN PEGAWAI BLUD NON ASN PUSKESMAS KARANGANYAR TAHUN 2026",
+        "href": "https://pkmkaranganyar.ngawikab.go.id/?p=252",
+        "date": "2026-10-02 05:56:32"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS PADAS",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmpadas.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmpadas.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Padas | Kabupaten Ngawi – Selamat Datang Di Website Resmi Puskesmas Padas",
+      "last_post": {
+        "title": "HASIL SELEKSI PENGADAAN TENAGA BADAN LAYANAN UMUM DAERAH (BLUD) NON-ASN PUSKESMAS PADAS TAHUN 2026",
+        "href": "https://pkmpadas.ngawikab.go.id/hasil-seleksi-pengadaan-tenaga-badan-layanan-umum-daerah-blud-non-asn-puskesmas-padas-tahun-2026/",
+        "date": "2026-10-02 03:20:27"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS JOGOROGO",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmjogorogo.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmjogorogo.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Jogorogo | Kabupaten Ngawi - Website Resmi Puskesmas Jogorogo Kabupaten Ngawi",
+      "last_post": {
+        "title": "PENGUMUMAN HASIL SELEKSI PENGADAAN TENAGA BLUD NON ASN",
+        "href": "https://pkmjogorogo.ngawikab.go.id/pengumuman-hasil-seleksi-pengadaan-tenaga-blud-non-asn/",
+        "date": "2026-10-02 02:43:17"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -1344,9 +1512,9 @@
       "opensid_version": null,
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
+        "has_comments": true,
         "system": "wordpress",
-        "akismet": false,
+        "akismet": true,
         "comment_admin_url": "https://pkmngrambe.ngawikab.go.id/wp-admin/edit-comments.php"
       },
       "title": "Puskesmas Ngrambe | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Ngrambe",
@@ -1406,10 +1574,10 @@
       "opensid_version": null,
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
-        "akismet": false,
-        "comment_admin_url": ""
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pdam.ngawikab.go.id/wp-admin/edit-comments.php"
       },
       "title": "Perumda Air Minum Kabupaten Ngawi Tirto Kertonegoro",
       "last_post": {
@@ -1664,6 +1832,37 @@
         "title": "Survey Kepuasan Masyarakat",
         "href": "https://dp3akb.ngawikab.go.id/9851-2/",
         "date": "2026-07-12 16:56:37"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "PUSKESMAS GEMARANG",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmgemarang.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": false,
+        "system": "wordpress",
+        "akismet": false,
+        "comment_admin_url": "https://pkmgemarang.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Gemarang | Kabupaten Ngawi - Jln RAYA NGAWI-SOLO KM 9, KEDUNGGALAR, NGAWI",
+      "last_post": {
+        "title": "NILAI IKM PUSKESMAS GEMARANG TW 1 2026",
+        "href": "https://pkmgemarang.ngawikab.go.id/nilai-ikm-puskesmas-gemarang-tw-1-2026/",
+        "date": "2026-07-07 06:41:57"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -1981,6 +2180,37 @@
       "foreign_scripts": []
     },
     {
+      "name": "PUSKESMAS PITU",
+      "category": "PUSKESMAS",
+      "kecamatan": "",
+      "url": "https://pkmpitu.ngawikab.go.id",
+      "url_lama": null,
+      "domain": "desa.id",
+      "domain_migrated": false,
+      "status": "AMAN",
+      "http_status": 200,
+      "error": null,
+      "platform": "Website Lain",
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": {
+        "has_comments": true,
+        "system": "wordpress",
+        "akismet": true,
+        "comment_admin_url": "https://pkmpitu.ngawikab.go.id/wp-admin/edit-comments.php"
+      },
+      "title": "Puskesmas Pitu | Kabupaten Ngawi - Selamat Datang Di Website Resmi Puskesmas Pitu",
+      "last_post": {
+        "title": "PERINGATAN HARI KESEHATAN NASIONAL KE 61 DI PENDOPO WEDYA GRAHA KABUPATEN NGAWI",
+        "href": "https://pkmpitu.ngawikab.go.id/peringatan-hari-kesehatan-nasional-ke-61-di-pendopo-wedya-graha-kabupaten-ngawi/",
+        "date": "2025-11-13 03:22:01"
+      },
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
       "name": "GENENG",
       "category": "KECAMATAN",
       "kecamatan": "",
@@ -2121,182 +2351,6 @@
         "comment_admin_url": ""
       },
       "title": "Selamat Datang",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS WALIKUKUN",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmwalikukun.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS TAMBAKBOYO",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmtambakboyo.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS PITU",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmpitu.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS PADAS",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmpadas.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS KAUMAN",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmkauman.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS KARANGANYAR",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmkaranganyar.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS JOGOROGO",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmjogorogo.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Connection Timeout",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
-      "last_post": null,
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "PUSKESMAS GEMARANG",
-      "category": "PUSKESMAS",
-      "kecamatan": "",
-      "url": "https://pkmgemarang.ngawikab.go.id",
-      "url_lama": null,
-      "domain": "desa.id",
-      "domain_migrated": false,
-      "status": "OFFLINE",
-      "http_status": null,
-      "error": "Offline / Koneksi gagal",
-      "platform": null,
-      "opensid_version": null,
-      "spam_comments": [],
-      "comment_system": null,
-      "title": "",
       "last_post": null,
       "repeated_posts": [],
       "keywords": [],
