@@ -1,11 +1,11 @@
 {
-  "scanned_at": "2027-01-01T01:27:55.260160",
+  "scanned_at": "2027-01-02T01:19:30.865154",
   "profile": "desa",
   "summary": {
     "total": 213,
     "detected": 0,
-    "safe": 152,
-    "offline": 61,
+    "safe": 151,
+    "offline": 62,
     "critical": 0
   },
   "results": [
@@ -1016,10 +1016,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://sumengko.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Sumengko Kecamatan Kwadungan Kabupaten Ngawi",
       "last_post": {
@@ -2225,10 +2225,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": false,
-        "system": null,
+        "has_comments": true,
+        "system": "opensid",
         "akismet": false,
-        "comment_admin_url": ""
+        "comment_admin_url": "https://sriwedari.kabngawi.id/index.php/comment"
       },
       "title": "Website Resmi Desa Sriwedari Kecamatan Karanganyar Kabupaten Ngawi",
       "last_post": {
@@ -2380,10 +2380,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://ngancar.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Ngancar Kecamatan Pitu Kabupaten Ngawi",
       "last_post": {
@@ -2885,7 +2885,7 @@
       "last_post": {
         "title": "Pemdes Sambiroto Fasilitasi Penyaluran Bantuan Pangan kepada 415 Penerima Manfaat",
         "href": "https://sambiroto.kabngawi.id/artikel/2025/12/28/pemdes-sambiroto-fasilitasi-penyaluran-bantuan-pangan-kepada-415-penerima-manfaat",
-        "date": "2025-12-28 08:18:50"
+        "date": "2025-12-28 00:00:00"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -3713,16 +3713,16 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://giriharjo.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Giriharjo Kecamatan Ngrambe Kabupaten Ngawi",
       "last_post": {
         "title": "Musyawarah Desa Penetapan APBDES Tahun 2025",
         "href": "https://giriharjo.kabngawi.id/artikel/2025/02/13/musyawarah-desa-penetapan-apbdes-tahun-2025",
-        "date": "2025-02-13 12:17:29"
+        "date": "2025-02-13 00:00:00"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -3744,10 +3744,10 @@
       "opensid_version": "2607.0.1",
       "spam_comments": [],
       "comment_system": {
-        "has_comments": true,
-        "system": "opensid",
+        "has_comments": false,
+        "system": null,
         "akismet": false,
-        "comment_admin_url": "https://manisharjo.kabngawi.id/index.php/comment"
+        "comment_admin_url": ""
       },
       "title": "Website Resmi Desa Manisharjo Kecamatan Ngrambe Kabupaten Ngawi",
       "last_post": {
@@ -4281,37 +4281,6 @@
         "title": "MUSDES TAHUN 2023",
         "href": "https://wonosari.kabngawi.id/artikel/2023/02/18/musdes-tahun-2023",
         "date": "2023-02-18 02:15:12"
-      },
-      "repeated_posts": [],
-      "keywords": [],
-      "critical": false,
-      "foreign_scripts": []
-    },
-    {
-      "name": "Klampisan",
-      "category": "DESA",
-      "kecamatan": "Geneng",
-      "url": "https://klampisan.kabngawi.id",
-      "url_lama": "https://klampisan.desa.id",
-      "domain": "kabngawi.id",
-      "domain_migrated": true,
-      "status": "AMAN",
-      "http_status": 200,
-      "error": null,
-      "platform": "OpenSID",
-      "opensid_version": "2607.0.1",
-      "spam_comments": [],
-      "comment_system": {
-        "has_comments": false,
-        "system": null,
-        "akismet": false,
-        "comment_admin_url": ""
-      },
-      "title": "Website Resmi Desa Klampisan Kecamatan Geneng Kabupaten Ngawi",
-      "last_post": {
-        "title": "Sosialisasi PEMILU 2024",
-        "href": "https://klampisan.kabngawi.id/artikel/2023/02/17/sosialisasi-pemilu-2024",
-        "date": "2023-02-17 00:00:00"
       },
       "repeated_posts": [],
       "keywords": [],
@@ -5485,6 +5454,28 @@
       "kecamatan": "Jogorogo",
       "url": "https://kletekan.kabngawi.id",
       "url_lama": "https://kletekan.desa.id",
+      "domain": "kabngawi.id",
+      "domain_migrated": true,
+      "status": "OFFLINE",
+      "http_status": 403,
+      "error": "Offline / Connection Timeout (HTTP 403)",
+      "platform": null,
+      "opensid_version": null,
+      "spam_comments": [],
+      "comment_system": null,
+      "title": "",
+      "last_post": null,
+      "repeated_posts": [],
+      "keywords": [],
+      "critical": false,
+      "foreign_scripts": []
+    },
+    {
+      "name": "Klampisan",
+      "category": "DESA",
+      "kecamatan": "Geneng",
+      "url": "https://klampisan.kabngawi.id",
+      "url_lama": "https://klampisan.desa.id",
       "domain": "kabngawi.id",
       "domain_migrated": true,
       "status": "OFFLINE",
